@@ -1,23 +1,23 @@
 {
  "unit_id": "ch04-l04",
- "material_version": "v15",
+ "material_version": "v16",
  "status": "user-authorized",
  "source_issue": 504,
  "distribution_issue": 19,
- "base_commit": "2d25a748852f9f805600508353d97bf903f8308c",
- "distribution_base_commit": "82f667cbead183dea8741682590ac9f23480d2d8",
+ "base_commit": "ac001c25e268189a80ed496f8e1eae409e5782cb",
+ "distribution_base_commit": "ddbc2d9efcb55d5a4b9cdbf27e95cb832b3e5d89",
  "approval_type": "explicit-user-instruction",
- "scope": "両冊の準備セルのバージョン判定とインストール指定を公開版0.8.2に合わせ、演習の巻末注記も統一する。",
+ "scope": "観光案内の表題と施設名を、明るい背景で読める濃い紺色に統一した。",
  "publication_files": [
   {
-   "path": "4コマ_サンプルケース_まついわ観光案内_v15.ipynb",
+   "path": "4コマ_サンプルケース_まついわ観光案内_v16.ipynb",
    "bytes": 10269,
-   "sha256": "6b503d2e1859733910870c2e3882fee4b9d103abe736f946cc39033e604dd139"
+   "sha256": "376ba2b61b9633bf43ab1f76fc9b573ebe8ad9da8c29887728f2f8ced89c17df"
   },
   {
-   "path": "4コマ_演習ノートブック_課題解決の過程を追体験する_v15.ipynb",
+   "path": "4コマ_演習ノートブック_課題解決の過程を追体験する_v16.ipynb",
    "bytes": 1612007,
-   "sha256": "2cdca09026a65cd9b9c309eb0bd933890bc6278d803723c132e09c937c7ddcdc"
+   "sha256": "3951f2fee106acdb04d37fbb68fd9699cf62f07f2d3ce14ffe9392afed5260ef"
   },
   {
    "path": "README.md",
@@ -31,8 +31,8 @@
   },
   {
    "path": "data/runtime_bundle.json",
-   "bytes": 420185,
-   "sha256": "5ec5f5df58fc444564a61a5d81af0057baeb805c97731b472c47719d6362dba0"
+   "bytes": 420270,
+   "sha256": "e4f25ce730c885483f38abc11b00da58130020e2760022d234ba151bfa42d30a"
   },
   {
    "path": "data/search/provenance.json",
@@ -61,8 +61,8 @@
   },
   {
    "path": "src/app.py",
-   "bytes": 11962,
-   "sha256": "e10a31d83139bc121d36e952018b2a5df95e96aec0492439d799b0882f074b9c"
+   "bytes": 12046,
+   "sha256": "15a5dee8d2db1d2fb89b8db8a90080d37e2da3949afbe80180b3689d8b9c5b9a"
   },
   {
    "path": "src/campaign_starter.py",

@@ -52,6 +52,7 @@ class Matsuiwa:
             .matsuiwa { width:1100px; font-family: sans-serif; color:#1b3448; }
             .matsuiwa header { background:#e9f3f1; padding:28px; border-radius:12px; }
             .matsuiwa h1 { font-size:32px; margin:10px 0; }
+            .matsuiwa header h1, .matsuiwa article h3 { color:#1b3448 !important; }
             .matsuiwa .place-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:20px; }
             .matsuiwa article { padding:20px; border:1px solid #9bb1b8; border-radius:12px; background:white; }
             .matsuiwa .category { color:#176f7a; font-weight:normal; }
