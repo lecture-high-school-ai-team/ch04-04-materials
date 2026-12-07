@@ -7,7 +7,7 @@
  "base_commit": "2d25a748852f9f805600508353d97bf903f8308c",
  "distribution_base_commit": "82f667cbead183dea8741682590ac9f23480d2d8",
  "approval_type": "explicit-user-instruction",
- "scope": "両冊の準備セルのバージョン判定とインストール指定を公開版0.8.2に合わせる。",
+ "scope": "両冊の準備セルのバージョン判定とインストール指定を公開版0.8.2に合わせ、演習の巻末注記も統一する。",
  "publication_files": [
   {
    "path": "4コマ_サンプルケース_まついわ観光案内_v15.ipynb",
@@ -17,7 +17,7 @@
   {
    "path": "4コマ_演習ノートブック_課題解決の過程を追体験する_v15.ipynb",
    "bytes": 1612007,
-   "sha256": "0902c8bdfc5ce798969c7c89039362a641efbd87e4c955e0ed32438c790f7307"
+   "sha256": "2cdca09026a65cd9b9c309eb0bd933890bc6278d803723c132e09c937c7ddcdc"
   },
   {
    "path": "README.md",

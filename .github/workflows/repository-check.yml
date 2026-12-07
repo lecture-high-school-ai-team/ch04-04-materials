@@ -24,7 +24,7 @@ jobs:
           root = Path('.')
           name = '第4章_第4コマ_教材v15_配布元照合.json'
           raw = (root / name).read_bytes()
-          assert hashlib.sha256(raw).hexdigest() == '7d78ebfd439159a6105fbd3b1ced0b468666dc23b881db77266c846ecdd26d5d'
+          assert hashlib.sha256(raw).hexdigest() == 'ea281212732ea410c1d0c8010ca1646fb09732c52e284c4fd92851ae361790e3'
           record = json.loads(raw)
           assert record['unit_id'] == 'ch04-l04' and record['material_version'] == 'v15'
           expected = {name, '.github/workflows/repository-check.yml'}
